@@ -13,6 +13,7 @@ Download the full CV as [PDF](/cv/cv.pdf).
 ## Employment
 
 - **Associate professor**, Czech Technical University, CZ — 2022–present
+- **Visiting faculty**, Northeastern University, US — 2023–2026
 - **Contractor**, Lacework, US (remote) — 2022–2023
 - **Assistant professor**, Czech Technical University, CZ — 2017–2021
 - **Postdoctoral fellow**, Northeastern University, US — 2016–2017
@@ -38,18 +39,20 @@ Download the full CV as [PDF](/cv/cv.pdf).
 
 ## Community service
 
-- **General chair**, OOPSLA 2027, Prague (confirmed)
+- **General chair**, [SPLASH 2027](https://2027.splashcon.org/people-index), Prague
 - **Steering committee**, OOPSLA — from 2025
 - **Organizing committee**, MoreVMs 2025
 - **Organizing committee**, REBASE — from 2020
 - **Organizing committee**, Curry-On — 2017–2019
 - **Organizing committee**, Transformation Tool Contest (TTC) — 2015–2019
+- **Housing chair**, ETAPS 2019
 - **Web co-chair**, SPLASH 2018
 - **Steering committee**, Super and Distributed Computing Summer Camp (SC-CAMP) — from 2011
 
 ## Program committees
 
 - MPLR 2026
+- ‹Programming› 2025 — Student Research Competition (reviewer and poster and presentation juries)
 - ISSTA 2021 — Artifact Evaluation
 - CARLA (Latin America High Performance Computing Conference) — 2018–2021
 - SEAMS 2018 — Artifact Evaluation
@@ -63,6 +66,7 @@ Download the full CV as [PDF](/cv/cv.pdf).
 
 ## Reviewing
 
+- **SoftwareX** — 2026
 - **Future Generation Computer Systems** — 2017, 2018, 2020
 - **Journal of Visual Languages and Computing** — 2018
 - **IEEE Transactions on Network and Service Management** — 2014
